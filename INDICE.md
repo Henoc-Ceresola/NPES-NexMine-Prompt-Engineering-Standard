@@ -2,6 +2,8 @@
 
 Mapa completo de los documentos incorporados en `NPES-NexMine-Prompt-Engineering-Standard`.
 
+> ⏸️ **Proyecto en pausa ordenada desde el 19/12/2026 (`v0.1.1-pausa-ordenada`).** No cancelado. Ver [ESTADO.md](ESTADO.md).
+
 ## Raíz
 - [README.md](README.md) — Presentación, reglas y estructura del repositorio.
 - [ESTADO.md](ESTADO.md) — Estado de cobertura, anomalías detectadas y pendientes.
@@ -48,4 +50,5 @@ Mapa completo de los documentos incorporados en `NPES-NexMine-Prompt-Engineering
 ## 10_HISTORIAL_Y_DECISIONES
 - [10_HISTORIAL_Y_DECISIONES/README.md](10_HISTORIAL_Y_DECISIONES/README.md)
 - [10_HISTORIAL_Y_DECISIONES/REGISTRO_FUENTES_Y_RECUPERACION_2026-12-19.md](10_HISTORIAL_Y_DECISIONES/REGISTRO_FUENTES_Y_RECUPERACION_2026-12-19.md) — **Hecho documentado** · Registro completo de fuentes consultadas, recuperadas y pendientes.
+- [10_HISTORIAL_Y_DECISIONES/AUDITORIA_COMPLEMENTARIA_2026-12-19.md](10_HISTORIAL_Y_DECISIONES/AUDITORIA_COMPLEMENTARIA_2026-12-19.md) — **Hecho observado + Referencias secundarias** · Auditoría complementaria de otro asistente: inventario, conversaciones históricas, 3 recursos visuales, clasificación A–F y pendientes (incl. expediente ZIP del 17/12/2026).
 - [10_HISTORIAL_Y_DECISIONES/HISTORIAL_VERSIONES_Y_DECISIONES.md](10_HISTORIAL_Y_DECISIONES/HISTORIAL_VERSIONES_Y_DECISIONES.md) — **Hecho documentado + Propuesta** · Historial de versiones y decisiones técnicas.
